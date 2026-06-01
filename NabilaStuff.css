@@ -1,0 +1,17 @@
+body {
+    background-color: #ffffff !important; /* !important menjamin warna ini yang dipakai */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-carousel img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.product-card img {
+    height: 250px;
+    object-fit: cover;
+}
